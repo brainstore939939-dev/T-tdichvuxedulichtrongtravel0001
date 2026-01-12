@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xe Limousine – Dịch vụ xe VIP có tài xế</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+    body{background:#0e0e0e;color:#f5f5f5;line-height:1.6}
+
+    /* HERO */
+    .hero{
+      background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+      url('https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      min-height:95vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+    .hero h1{font-size:44px;color:#f5c76a;letter-spacing:1px}
+    .hero p{font-size:18px;max-width:760px;margin:20px auto;color:#ddd}
+    .hero .btn{
+      display:inline-block;margin-top:35px;padding:15px 38px;
+      background:linear-gradient(135deg,#f5c76a,#d4a94a);
+      color:#000;font-weight:700;border-radius:40px;text-decoration:none;
+    }
+
+    section{padding:80px 20px}
+    .container{max-width:1100px;margin:auto}
+
+    /* GIỚI THIỆU */
+    .about{text-align:center;max-width:850px;margin:auto}
+    .about h2{font-size:32px;color:#f5c76a;margin-bottom:20px}
+
+    /* LÝ DO CHỌN */
+    .reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px;margin-top:50px}
+    .reason{background:#161616;padding:30px;border-radius:18px;border:1px solid #2a2a2a}
+    .reason h3{color:#f5c76a;margin-bottom:10px}
+
+    /* XE */
+    .cars{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+    .car{background:#161616;border-radius:18px;overflow:hidden}
+    .car img{width:100%;height:210px;object-fit:cover}
+    .car .info{padding:20px}
+    .car h3{color:#f5c76a}
+
+    /* FORM */
+    .form-box{background:#161616;border-radius:22px;padding:40px;max-width:600px;margin:80px auto 0;border:1px solid #2a2a2a}
+    .form-box h2{text-align:center;color:#f5c76a;margin-bottom:25px}
+    .form-box input,.form-box textarea{
+      width:100%;padding:14px;margin-bottom:15px;border-radius:10px;
+      border:none;background:#0e0e0e;color:#fff
+    }
+    .form-box button{
+      width:100%;padding:14px;border:none;border-radius:30px;
+      background:linear-gradient(135deg,#f5c76a,#d4a94a);
+      font-weight:700
+    }
+
+    /* ZALO FLOAT */
+    .zalo{
+      position:fixed;bottom:25px;right:20px;background:#00c300;
+      color:#fff;padding:14px 18px;border-radius:50px;
+      font-weight:700;text-decoration:none;box-shadow:0 10px 25px rgba(0,0,0,.4)
+    }
+
+    footer{text-align:center;padding:30px;color:#777}
+
+    @media(max-width:768px){
+      .hero h1{font-size:30px}
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <div>
+    <h1>DỊCH VỤ XE VIP – LIMOUSINE</h1>
+    <p>Chỉ cần một cuộc gọi – Chúng tôi lo trọn chuyến đi. Xe sang, tài xế chuẩn mực, đúng giờ tuyệt đối.</p>
+    <a class="btn" href="#datxe">Đặt xe ngay</a>
+  </div>
+</div>
+
+<section>
+  <div class="container about">
+    <h2>Vì sao khách hàng chọn chúng tôi?</h2>
+    <p>Khách thuê xe VIP không chỉ cần một chuyến đi – mà cần sự yên tâm, đẳng cấp và đúng cam kết.</p>
+
+    <div class="reasons">
+      <div class="reason">
+        <h3>🚘 Xe đúng hình – đúng đời</h3>
+        <p>Không tráo xe, không phát sinh, xe luôn sạch và mới.</p>
+      </div>
+      <div class="reason">
+        <h3>⏱️ Đúng giờ tuyệt đối</h3>
+        <p>Tài xế đến sớm 10–15 phút, không để khách chờ.</p>
+      </div>
+      <div class="reason">
+        <h3>🤝 Phục vụ chuẩn VIP</h3>
+        <p>Lịch sự – kín đáo – tôn trọng riêng tư khách hàng.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#0b0b0b">
+  <div class="container">
+    <h2 style="text-align:center;color:#f5c76a;margin-bottom:50px">Dòng xe phục vụ</h2>
+    <div class="cars">
+      <div class="car">
+        <img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?auto=format&fit=crop&w=1200&q=80">
+        <div class="info">
+          <h3>SUV / MPV 7 chỗ</h3>
+          <p>Rộng rãi – Gia đình – Đi tỉnh dài ngày.</p>
+        </div>
+      </div>
+      <div class="car">
+        <img src="https://images.unsplash.com/photo-1583267746291-7c1f6e9a0e55?auto=format&fit=crop&w=1200&q=80">
+        <div class="info">
+          <h3>Limousine VIP</h3>
+          <p>Ghế massage – Riêng tư – Khách doanh nhân.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="datxe">
+  <div class="container" style="text-align:center">
+    <h2 style="color:#f5c76a;font-size:32px;margin-bottom:20px">Liên hệ đặt xe trực tiếp</h2>
+    <p style="max-width:720px;margin:0 auto 30px;color:#ddd">
+      Với dịch vụ xe VIP – Limousine, chúng tôi ưu tiên trao đổi trực tiếp để nắm rõ lịch trình,
+      đảm bảo <b>đúng xe – đúng giờ – đúng nhu cầu</b>. Chỉ cần gọi hoặc nhắn Zalo, bạn sẽ được báo giá ngay.
+    </p>
+
+    <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center">
+      <a href="tel:0900000000" style="padding:16px 34px;border-radius:40px;background:linear-gradient(135deg,#f5c76a,#d4a94a);color:#000;font-weight:700;text-decoration:none">📞 Gọi trực tiếp</a>
+      <a href="https://zalo.me/0900000000" style="padding:16px 34px;border-radius:40px;border:2px solid #f5c76a;color:#f5c76a;font-weight:700;text-decoration:none">💬 Nhắn Zalo</a>
+    </div>
+
+    <p style="margin-top:25px;color:#aaa;font-size:14px">⏱️ Phản hồi nhanh · 🚘 Xe đúng hình · 💰 Giá rõ ràng</p>
+  </div>
+</section>
+
+<a class="zalo" href="https://zalo.me/0900000000">💬 Zalo</a>
+
+<section style="background:#0b0b0b">
+  <div class="container" style="text-align:center">
+    <h2 style="color:#f5c76a;margin-bottom:20px">Uy tín địa phương</h2>
+    <p style="max-width:760px;margin:0 auto 30px;color:#ddd">
+      Chúng tôi phục vụ thường xuyên tại khu vực địa phương, được khách hàng quen giới thiệu lại.
+      Ưu tiên an toàn – đúng hẹn – giữ chữ tín trong từng chuyến xe.
+    </p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center">
+      <div style="text-align:left">
+        <p>📍 <b>Khu vực hoạt động chính:</b></p>
+        <p>• Đưa đón sân bay</p>
+        <p>• Đi tỉnh – công tác – du lịch</p>
+        <p>• Phục vụ khách quen, doanh nghiệp địa phương</p>
+        <p style="margin-top:15px;color:#aaa">🔒 Thông tin rõ ràng – Gặp tài xế trước chuyến đi</p>
+      </div>
+      <iframe 
+        src="https://www.google.com/maps?q=Ho%20Chi%20Minh%20City&output=embed"
+        width="100%" height="260" style="border:0;border-radius:16px"
+        allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Dịch vụ xe VIP – Limousine | Thiết kế tối ưu cho Blogger
+</footer>
+
+</body>
+</html>
